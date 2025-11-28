@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Bella Vista</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Bella Vista</h1>
+            <p class="hero-subtitle">Authentic Italian Cuisine Since 1995</p>
+            <a href="#menu" class="btn btn-primary">View Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="mains">Main Courses</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">🍞</div>
+                    <h3>Bruschetta</h3>
+                    <p>Fresh tomatoes, basil, and mozzarella on toasted bread</p>
+                    <span class="price">$12</span>
+                </div>
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">🥗</div>
+                    <h3>Caesar Salad</h3>
+                    <p>Crisp romaine lettuce with parmesan and croutons</p>
+                    <span class="price">$10</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">🍝</div>
+                    <h3>Spaghetti Carbonara</h3>
+                    <p>Classic Italian pasta with eggs, cheese, and pancetta</p>
+                    <span class="price">$18</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">🍕</div>
+                    <h3>Margherita Pizza</h3>
+                    <p>Fresh mozzarella, tomato sauce, and basil</p>
+                    <span class="price">$16</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">🥩</div>
+                    <h3>Grilled Salmon</h3>
+                    <p>Atlantic salmon with lemon butter and vegetables</p>
+                    <span class="price">$24</span>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">🍖</div>
+                    <h3>Beef Tenderloin</h3>
+                    <p>Premium cut with roasted potatoes and seasonal vegetables</p>
+                    <span class="price">$28</span>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">🍰</div>
+                    <h3>Tiramisu</h3>
+                    <p>Traditional Italian dessert with coffee and mascarpone</p>
+                    <span class="price">$9</span>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">🍨</div>
+                    <h3>Gelato</h3>
+                    <p>House-made Italian ice cream, choice of flavors</p>
+                    <span class="price">$7</span>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">🍷</div>
+                    <h3>Wine Selection</h3>
+                    <p>Curated selection of Italian and international wines</p>
+                    <span class="price">$8-15</span>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">☕</div>
+                    <h3>Espresso</h3>
+                    <p>Authentic Italian espresso, served hot</p>
+                    <span class="price">$4</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Bella Vista Restaurant has been serving authentic Italian cuisine for over 25 years. Our passion for traditional recipes, combined with fresh, locally-sourced ingredients, creates an unforgettable dining experience.</p>
+                    <p>Our head chef, Marco Rossi, brings over 30 years of culinary expertise from Italy, ensuring every dish is prepared with the utmost care and authenticity.</p>
+                    <p>We believe in creating a warm, welcoming atmosphere where friends and family can gather to enjoy exceptional food and create lasting memories.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">🍽️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Main Street<br>New York, NY 10001</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@bellavista.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕒 Hours</h3>
+                        <p>Monday - Thursday: 11am - 10pm<br>
+                           Friday - Saturday: 11am - 11pm<br>
+                           Sunday: 12pm - 9pm</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bella Vista Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
